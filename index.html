@@ -56,7 +56,7 @@
 
          <div class="header-content container">
             <div class="header-txt">
-               <h1>TU MEJOR DESTINO</h1>
+               <h1>TU MEJOR DESTINO PARA DISFRUTAR</h1>
                <p>
                   Porque para CONSERVAR tu alegria nesesitas disfrutar de la belleza
                   de este mundo con sus diferentes sitios turisticos y sus 
@@ -130,10 +130,10 @@
     </form>
 
     <!-- Formulario Registro -->
-    <form id="register-form" class="tab-content">
-      <input type="text" placeholder="Nombre completo" required>
-      <input type="email" placeholder="Correo electrónico" required>
-      <input type="password" placeholder="Contraseña" required>
+    <form id="register-form" class="tab-content" method="post" action="registrar.php">
+      <input type="text" name="Nombre" placeholder="Nombre completo" required>
+      <input type="email" name="correo" placeholder="Correo electrónico" required>
+      <input type="password" name="Contraseña" placeholder="Contraseña" required>
       <button type="submit" class="btn-register">Crear Cuenta</button>
     </form>
   </div>
